@@ -20,3 +20,7 @@ export function loadStakeLimit(): number {
 export function saveStakeLimit(limit: number): void {
   if (typeof localStorage !== 'undefined') localStorage.setItem(KEY, String(limit));
 }
+
+export function clearStakeLimit(): void {
+  if (typeof localStorage !== 'undefined') localStorage.removeItem(KEY);
+}

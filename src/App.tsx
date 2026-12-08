@@ -2,8 +2,8 @@ import { useEffect, useState } from 'react';
 import { fixtures } from './data/fixtures';
 import type { OddsFormat } from './lib/odds';
 import type { SlipItem } from './lib/slip';
-import { loadBets, saveBets, type Bet } from './lib/bets';
-import { loadStakeLimit, saveStakeLimit } from './lib/limits';
+import { clearBets, loadBets, saveBets, type Bet } from './lib/bets';
+import { clearStakeLimit, DEFAULT_STAKE_LIMIT, loadStakeLimit, saveStakeLimit } from './lib/limits';
 import FixtureList from './components/FixtureList';
 import BetSlip from './components/BetSlip';
 import BetHistory from './components/BetHistory';
@@ -21,6 +21,15 @@ export default function App() {
 
   function toggle(item: SlipItem) {
     setSlip((s) => (s.some((i) => i.selectionId === item.selectionId) ? s.filter((i) => i.selectionId !== item.selectionId) : [...s, item]));
+  }
+
+  function resetDemoData() {
+    clearBets();
+    clearStakeLimit();
+    setBets([]);
+    setStakeLimit(DEFAULT_STAKE_LIMIT);
+    setSlip([]);
+    setView('sports');
   }
 
   return (
@@ -70,6 +79,7 @@ export default function App() {
       <footer>
         <strong>18+</strong> · Play responsibly · Set a stake limit any time from <button className="link" onClick={() => setShowLimits(true)}>Limits</button>.
         This is a prototype: no real money, no real odds.
+        <button className="link" onClick={resetDemoData}>Reset demo data</button>
       </footer>
 
       {showLimits && (

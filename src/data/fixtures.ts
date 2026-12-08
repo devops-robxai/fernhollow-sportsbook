@@ -36,10 +36,13 @@ function fixture(id: string, league: string, home: string, away: string, kickoff
 }
 
 export const fixtures: Fixture[] = [
-  fixture('f1', 'Northern Premier', 'Brackenford Rovers', 'Ostmere United', 'Thu 19:45', [2.3, 3.4, 2.9]),
-  fixture('f2', 'Northern Premier', 'Harrowgate Athletic', 'Kelvale Town', 'Fri 20:00', [1.5, 4.2, 6.5]),
-  fixture('f3', 'Coastal League, Division One', 'Saltmarsh FC', 'Duncliffe City', 'Sat 12:30', [2.0, 3.25, 3.75]),
-  fixture('f4', 'Coastal League, Division One', 'Ashby Wanderers', 'Pellingham Albion', 'Sat 15:00', [2.5, 3.2, 2.75]),
-  fixture('f5', 'Valemark Cup', 'Morrow Bay', 'Thornwick Rangers', 'Sat 17:30', [4.0, 3.8, 1.8]),
-  fixture('f6', 'Valemark Cup', 'Eastwold Harriers', 'Glenrock Celtic', 'Sun 14:00', [2.1, 3.3, 3.5]),
+  fixture('f7', 'English Premier League', 'Arsenal', 'Liverpool', 'Sat 12:30', [2.4, 3.3, 2.9]),
+  fixture('f8', 'English Premier League', 'Manchester City', 'Chelsea', 'Sat 17:30', [1.65, 4.0, 5.0]),
+  fixture('f9', 'English Premier League', 'Aston Villa', 'Newcastle United', 'Sun 16:30', [2.35, 3.4, 2.95]),
+  fixture('f10', 'La Liga', 'Real Madrid', 'Barcelona', 'Sat 20:00', [2.1, 3.6, 3.2]),
+  fixture('f11', 'La Liga', 'Atlético Madrid', 'Sevilla', 'Sun 15:15', [1.75, 3.6, 4.8]),
+  fixture('f12', 'La Liga', 'Real Sociedad', 'Athletic Bilbao', 'Sun 17:30', [2.45, 3.2, 2.95]),
+  fixture('f13', 'Ligue 1', 'Paris Saint-Germain', 'Olympique de Marseille', 'Sun 19:45', [1.55, 4.3, 5.5]),
+  fixture('f14', 'Ligue 1', 'AS Monaco', 'Olympique Lyonnais', 'Sat 16:00', [2.05, 3.5, 3.4]),
+  fixture('f15', 'Ligue 1', 'Lille OSC', 'RC Lens', 'Sat 18:00', [2.25, 3.3, 3.2]),
 ];

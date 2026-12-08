@@ -27,6 +27,10 @@ export function saveBets(bets: Bet[]): void {
   if (typeof localStorage !== 'undefined') localStorage.setItem(KEY, JSON.stringify(bets));
 }
 
+export function clearBets(): void {
+  if (typeof localStorage !== 'undefined') localStorage.removeItem(KEY);
+}
+
 /** Mocked bet placement: no network, just a short delay. */
 export function placeBets(newBets: NewBet[]): Promise<Bet[]> {
   return new Promise((resolve) => {
